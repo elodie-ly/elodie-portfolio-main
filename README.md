@@ -1,10 +1,12 @@
 # Elodie Liu | Design Portfolio
 
-Selected XR, interaction design and digital exhibition projects.
+Seven selected projects in interaction design, XR and digital exhibitions.
 
-[View the portfolio online](https://elodie-ly.github.io/elodie-portfolio/)
+[View the portfolio](https://elodie-ly.github.io/elodie-portfolio-main/)
 
-[Download the original PDF (17.9 MB)](https://github.com/elodie-ly/elodie-portfolio/raw/refs/heads/main/Portfolio_Elodie.pdf)
+[Open the full-resolution PDF (19.46 MB)](https://elodie-ly.github.io/elodie-portfolio-main/Portfolio_Elodie.pdf)
+
+[Download the offline portfolio](https://github.com/elodie-ly/elodie-portfolio-main/archive/refs/heads/main.zip). Extract the ZIP and open `index.html`.
 
 ## Read on GitHub
 
@@ -13,7 +15,7 @@ Selected XR, interaction design and digital exhibition projects.
 
 ![Portfolio cover](views/top-01.webp)
 
-![Designer profile and index of six projects](views/top-02.webp)
+![Designer profile and index of seven projects](views/top-02.webp)
 
 </details>
 
@@ -45,6 +47,21 @@ Selected XR, interaction design and digital exhibition projects.
 ![Interface flow and the karaoke journey](views/sing-03.webp)
 
 ![Visual system, prototype tasks and usability iterations](views/sing-04.webp)
+
+</details>
+
+<details>
+<summary>Stroll Along the Central Axis</summary>
+
+![Hearing Beijing on the map: a soundscape tour of the Central Axis](views/stroll-along-the-central-axis-01.webp)
+
+![Project context and the soundscape research](views/stroll-along-the-central-axis-02.webp)
+
+![Field observations and design development](views/stroll-along-the-central-axis-03.webp)
+
+![The map and the visitor experience](views/stroll-along-the-central-axis-04.webp)
+
+![Soundscape tour design and project outcome](views/stroll-along-the-central-axis-05.webp)
 
 </details>
 
@@ -95,3 +112,4 @@ Selected XR, interaction design and digital exhibition projects.
 ![Closing page](views/closing-01.webp)
 
 </details>
+
