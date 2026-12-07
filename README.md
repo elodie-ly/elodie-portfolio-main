@@ -4,7 +4,7 @@ Seven selected projects in interaction design, XR and digital exhibitions.
 
 [View the portfolio](https://elodie-ly.github.io/elodie-portfolio-main/)
 
-[Open the full-resolution PDF (19.46 MB)](https://elodie-ly.github.io/elodie-portfolio-main/Portfolio_Elodie.pdf)
+[Open the full-resolution watermarked PDF (19.46 MB)](https://elodie-ly.github.io/elodie-portfolio-main/Portfolio_Elodie.pdf)
 
 [Download the offline portfolio](https://github.com/elodie-ly/elodie-portfolio-main/archive/refs/heads/main.zip). Extract the ZIP and open `index.html`.
 

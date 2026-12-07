@@ -2,71 +2,53 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#151515">
-  <meta name="description" content="Selected projects in interaction design, XR and digital exhibitions by Yunyi (Elodie) Liu.">
+  <meta name="description" content="Yunyi (Elodie) Liu’s portfolio of seven projects in interaction design, XR and digital exhibitions.">
   <meta property="og:title" content="Elodie Liu | Design Portfolio">
-  <meta property="og:description" content="Explore seven interaction design, XR and digital exhibition projects.">
-  
   <title>Elodie Liu | Design Portfolio</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; }
-    :root { color-scheme: dark; --header-height: 3.4rem; }
-    body { margin: 0; background: #111; color: #fafafa; font: 1rem/1.45 Inter, system-ui, sans-serif; }
+    :root { color-scheme: dark; }
+    body { margin: 0; min-height: 100vh; height: 100dvh; display: flex; flex-direction: column; background: #1c1c1c; color: #fafafa; font: 1rem/1.45 Inter, system-ui, sans-serif; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .5rem clamp(.75rem, 3vw, 2.5rem); background: #151515; border-bottom: 1px solid #383838; }
+    h1 { display: flex; align-items: baseline; gap: .65rem; font-size: 1rem; margin: 0; font-weight: 650; }
+    h1 span { font-size: .8rem; color: #c4c4c4; font-weight: 450; }
+    nav { display: flex; align-items: center; gap: clamp(.6rem, 2vw, 1.5rem); }
     a { color: inherit; }
-    .skip, .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-    .skip:focus { z-index: 9; top: 0; left: .5rem; width: auto; height: auto; padding: .7rem 1rem; clip-path: none; background: white; color: black; }
-    .bar { position: sticky; z-index: 5; top: 0; background: #151515; border-bottom: 1px solid #383838; }
-    .bar-inner { max-width: 100rem; margin: auto; min-height: var(--header-height); display: flex; align-items: center; justify-content: space-between; gap: .65rem; padding: .3rem clamp(.75rem,3vw,2.5rem); }
-    .identity, .download, .menu a { text-decoration: none; }
-    .identity { display: inline-flex; align-items: baseline; gap: .7rem; font-weight: 650; white-space: nowrap; }
-    .identity span { font-size: .78rem; font-weight: 450; color: #bdbdbd; }
-    .controls { display: flex; align-items: center; gap: clamp(.5rem,2vw,1.8rem); font-size: .87rem; }
-    details { position: relative; }
-    summary { display: flex; align-items: center; gap: .5rem; min-height: 2.65rem; padding: 0 .35rem; cursor: pointer; list-style: none; }
-    summary::-webkit-details-marker { display: none; }
-    summary::after { content: ''; width: .45rem; height: .45rem; border-bottom: 1.5px solid; border-right: 1.5px solid; transform: translateY(-.1rem) rotate(45deg); }
-    details[open] summary::after { transform: translateY(.12rem) rotate(225deg); }
-    .menu { position: absolute; right: 0; top: calc(100% + .35rem); z-index: 2; width: max-content; max-width: calc(100vw - 1.5rem); max-height: 70vh; overflow-y: auto; margin: 0; padding: .35rem; list-style: none; background: #202020; border: 1px solid #4b4b4b; border-radius: .65rem; box-shadow: 0 .6rem 2rem #0006; }
-    .menu a { display: block; padding: .65rem .85rem; border-radius: .3rem; }
-    .menu a:hover, .menu a:focus-visible { background: #363636; }
-    .download { display: inline-flex; min-height: 2.5rem; align-items: center; padding: .35rem .95rem; border-radius: 999px; background: #f0f0ee; color: #141414; font-weight: 600; white-space: nowrap; }
-    .download:hover { background: white; }
-    :focus-visible { outline: 3px solid #8fc7ff; outline-offset: 2px; }
-    main { max-width: 100rem; margin: 0 auto; background: #151515; }
-    section { scroll-margin-top: calc(var(--header-height) + 2px); }
-    .sheet { position: relative; width: 100%; }
-    .sheet img { display: block; width: 100%; height: auto; }
-    .hit { position: absolute; border-radius: .12rem; }
-    .hit:hover, .hit:focus-visible { outline: 2px solid #9ac9ff; outline-offset: -1px; background: #74a8ff24; }
-    @media (max-width: 38rem) { .identity span { display: none; } .bar-inner { padding-inline: .75rem; } }
-    @media (max-width: 32rem) { .menu { position: fixed; top: var(--header-height); right: .7rem; } }
-    @media print { .bar, .skip { display: none; } main { max-width: none; } }
+    nav a { display: inline-flex; align-items: center; min-height: 2.65rem; text-decoration: none; font-size: .87rem; white-space: nowrap; }
+    nav a:hover { text-decoration: underline; }
+    nav .download { border-radius: 2rem; padding: .3rem 1rem; background: #f0f0ee; color: #141414; font-weight: 600; }
+    a:focus-visible { outline: 3px solid #8fc7ff; outline-offset: 2px; }
+    main { flex: 1; min-height: 0; }
+    object { display: block; inline-size: 100%; block-size: 100%; border: 0; }
+    .fallback { padding: 1.3rem; }
+    @media (max-width: 32rem) {
+      header { gap: .1rem .75rem; }
+      h1 { gap: .45rem; }
+      nav { gap: .8rem; }
+    }
   </style>
 </head>
 <body>
-  <a class="skip" href="#silent-witnesses">Skip to the projects</a>
-  <header class="bar"><div class="bar-inner">
-    <a class="identity" href="#top">Elodie Liu <span>Design portfolio</span></a>
-    <nav class="controls" aria-label="Portfolio navigation">
-      <details id="projects"><summary>Projects</summary><ul class="menu">
-        <li><a href="#silent-witnesses">Silent Witnesses</a></li><li><a href="#the-oasis-within">The Oasis Within</a></li><li><a href="#sing">Sing</a></li><li><a href="#stroll-along-the-central-axis">Stroll Along the Central Axis</a></li><li><a href="#echoes-of-the-march">Echoes of the March</a></li><li><a href="#cuda">CUDA</a></li><li><a href="#keyway-drive">Keyway Drive</a></li></ul></details>
-      <a class="download" href="Portfolio_Elodie.pdf" download="Portfolio_Elodie.pdf">Download PDF</a>
+  <header>
+    <h1>Elodie Liu <span>Design portfolio</span></h1>
+    <nav aria-label="Portfolio">
+      <a href="projects.html#top">Projects</a>
+      <a href="Portfolio_Elodie.pdf?v=e042203d#page=1&amp;view=FitH">Open PDF</a>
+      <a class="download" href="Portfolio_Elodie.pdf?v=e042203d" download="Portfolio_Elodie_Watermarked.pdf">Download PDF</a>
     </nav>
-  </div></header>
-  <main><h1 class="visually-hidden">Yunyi (Elodie) Liu, design portfolio</h1>
-    <section id="top" aria-labelledby="title-top"><h2 id="title-top" class="visually-hidden">Introduction</h2><div class="sheet"><img src="views/top-01.webp" width="1920" height="1080" alt="Portfolio cover" fetchpriority="high"></div><div class="sheet"><img src="views/top-02.webp" width="1920" height="2160" alt="Designer profile and index of seven projects" loading="lazy" decoding="async"><a href="#silent-witnesses" style="left:4.8225%;top:61.5741%;width:39.6412%;height:5.1440%" title="View Silent Witnesses" class="hit" aria-label="View Silent Witnesses"></a><a href="#the-oasis-within" style="left:4.8225%;top:66.7181%;width:39.6412%;height:4.8868%" title="View The Oasis Within" class="hit" aria-label="View The Oasis Within"></a><a href="#sing" style="left:4.8225%;top:71.6049%;width:39.6412%;height:5.0583%" title="View Sing" class="hit" aria-label="View Sing"></a><a href="#stroll-along-the-central-axis" style="left:4.8225%;top:76.6632%;width:39.6412%;height:5.3155%" title="View Stroll Along the Central Axis" class="hit" aria-label="View Stroll Along the Central Axis"></a><a href="#echoes-of-the-march" style="left:4.8225%;top:81.9787%;width:39.6412%;height:4.9726%" title="View Echoes of the March" class="hit" aria-label="View Echoes of the March"></a><a href="#cuda" style="left:4.8225%;top:86.9513%;width:39.6412%;height:5.1440%" title="View CUDA" class="hit" aria-label="View CUDA"></a><a href="#keyway-drive" style="left:4.8225%;top:92.0953%;width:39.6412%;height:5.2298%" title="View Keyway Drive" class="hit" aria-label="View Keyway Drive"></a><a href="#silent-witnesses" style="left:48.6111%;top:80.5213%;width:14.3711%;height:10.4595%" title="View Silent Witnesses" class="hit" aria-label="View Silent Witnesses"></a><a href="#the-oasis-within" style="left:62.9823%;top:71.6907%;width:14.4676%;height:8.8306%" title="View The Oasis Within" class="hit" aria-label="View The Oasis Within"></a><a href="#sing" style="left:62.9823%;top:61.3169%;width:14.4676%;height:10.3738%" title="View Sing" class="hit" aria-label="View Sing"></a><a href="#stroll-along-the-central-axis" style="left:77.4498%;top:61.3169%;width:14.3711%;height:10.3738%" title="View Stroll Along the Central Axis" class="hit" aria-label="View Stroll Along the Central Axis"></a><a href="#echoes-of-the-march" style="left:77.4498%;top:71.6907%;width:14.3711%;height:8.8306%" title="View Echoes of the March" class="hit" aria-label="View Echoes of the March"></a><a href="#cuda" style="left:77.4498%;top:80.5213%;width:14.3711%;height:10.4595%" title="View CUDA" class="hit" aria-label="View CUDA"></a><a href="#keyway-drive" style="left:62.9823%;top:80.5213%;width:14.4676%;height:10.4595%" title="View Keyway Drive" class="hit" aria-label="View Keyway Drive"></a></div></section><section id="silent-witnesses" aria-labelledby="title-silent-witnesses"><h2 id="title-silent-witnesses" class="visually-hidden">Silent Witnesses</h2><div class="sheet"><img src="views/silent-witnesses-01.webp" width="1920" height="2351" alt="An installation exploring four animal perspectives and visitors’ movements" loading="lazy" decoding="async"><a href="#the-oasis-within" style="left:45.2083%;top:94.6406%;width:14.7247%;height:3.4879%" title="Next project, The Oasis Within" class="hit" aria-label="Next project, The Oasis Within"></a></div></section><section id="the-oasis-within" aria-labelledby="title-the-oasis-within"><h2 id="title-the-oasis-within" class="visually-hidden">The Oasis Within</h2><div class="sheet"><img src="views/the-oasis-within-01.webp" width="1920" height="2148" alt="Immersive installation and design concept" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/the-oasis-within-02.webp" width="1920" height="2160" alt="Wearing the sensor, exploring the scene and using a pulse signal in Unreal" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/the-oasis-within-03.webp" width="1920" height="2355" alt="Exploring the organs and seeing the island respond to a pulse" loading="lazy" decoding="async"><a href="#sing" style="left:43.0729%;top:93.9279%;width:14.7247%;height:3.4820%" title="Next project, Sing" class="hit" aria-label="Next project, Sing"></a></div></section><section id="sing" aria-labelledby="title-sing"><h2 id="title-sing" class="visually-hidden">Sing</h2><div class="sheet"><img src="views/sing-01.webp" width="1920" height="2160" alt="Project introduction and selecting songs before visiting a karaoke room" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/sing-02.webp" width="1920" height="3173" alt="Research, feature mapping and user personas" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/sing-03.webp" width="1920" height="2193" alt="Interface flow and the karaoke journey" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/sing-04.webp" width="1920" height="2748" alt="Visual system, prototype tasks and usability iterations" loading="lazy" decoding="async"><a href="#stroll-along-the-central-axis" style="left:42.3958%;top:95.2694%;width:14.7247%;height:2.9840%" title="Next project, Stroll Along the Central Axis" class="hit" aria-label="Next project, Stroll Along the Central Axis"></a></div></section><section id="stroll-along-the-central-axis" aria-labelledby="title-stroll-along-the-central-axis"><h2 id="title-stroll-along-the-central-axis" class="visually-hidden">Stroll Along the Central Axis</h2><div class="sheet"><img src="views/stroll-along-the-central-axis-01.webp" width="1920" height="1080" alt="Hearing Beijing on the map: a soundscape tour of the Central Axis" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/stroll-along-the-central-axis-02.webp" width="1920" height="2710" alt="Project context and the soundscape research" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/stroll-along-the-central-axis-03.webp" width="1920" height="2048" alt="Field observations and design development" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/stroll-along-the-central-axis-04.webp" width="1920" height="2048" alt="The map and the visitor experience" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/stroll-along-the-central-axis-05.webp" width="1920" height="2735" alt="Soundscape tour design and project outcome" loading="lazy" decoding="async"><a href="#echoes-of-the-march" style="left:42.3958%;top:94.9909%;width:14.7247%;height:2.9982%" title="Next project, Echoes of the March" class="hit" aria-label="Next project, Echoes of the March"></a></div></section><section id="echoes-of-the-march" aria-labelledby="title-echoes-of-the-march"><h2 id="title-echoes-of-the-march" class="visually-hidden">Echoes of the March</h2><div class="sheet"><img src="views/echoes-of-the-march-01.webp" width="1920" height="2160" alt="A shared collection of parade artefacts at St James Station" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/echoes-of-the-march-02.webp" width="1920" height="2160" alt="Visitor journey, five interaction states and group feedback" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/echoes-of-the-march-03.webp" width="1920" height="2160" alt="Physical prototype and the first round of user testing" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/echoes-of-the-march-04.webp" width="1920" height="2343" alt="Changes to the deposit process, follow-up testing and accessibility" loading="lazy" decoding="async"><a href="#cuda" style="left:42.3958%;top:94.1528%;width:14.7247%;height:3.4998%" title="Next project, CUDA" class="hit" aria-label="Next project, CUDA"></a></div></section><section id="cuda" aria-labelledby="title-cuda"><h2 id="title-cuda" class="visually-hidden">CUDA</h2><div class="sheet"><img src="views/cuda-01.webp" width="1920" height="2617" alt="Generative artwork, visual rhythm and how the p5.js implementation works" loading="lazy" decoding="async"><a href="#keyway-drive" style="left:42.0833%;top:95.9878%;width:14.7247%;height:3.1334%" title="Next project, Keyway Drive" class="hit" aria-label="Next project, Keyway Drive"></a></div></section><section id="keyway-drive" aria-labelledby="title-keyway-drive"><h2 id="title-keyway-drive" class="visually-hidden">Keyway Drive</h2><div class="sheet"><img src="views/keyway-drive-01.webp" width="1920" height="2162" alt="A speculative device and the world of digital access permits" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/keyway-drive-02.webp" width="1920" height="2160" alt="Policy brochure and package contents" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/keyway-drive-03.webp" width="1920" height="2161" alt="Desktop and mobile interface flows" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/keyway-drive-04.webp" width="1920" height="2161" alt="Applying for access, the device and its internal components" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/keyway-drive-05.webp" width="1920" height="2161" alt="Storyboards about internet borders and denied access" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/keyway-drive-06.webp" width="1920" height="2162" alt="Storyboards and the project’s AI acknowledgement" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/keyway-drive-07.webp" width="1920" height="2160" alt="Physical USB drive, packaging, brochure and advertisement" loading="lazy" decoding="async"></div><div class="sheet"><img src="views/keyway-drive-08.webp" width="1920" height="2160" alt="Instruction manual, technical drawings and packaging design" loading="lazy" decoding="async"></div></section><section id="closing" aria-labelledby="title-closing"><h2 id="title-closing" class="visually-hidden">Closing</h2><div class="sheet"><img src="views/closing-01.webp" width="1920" height="1080" alt="Closing page" loading="lazy" decoding="async"></div></section></main>
+  </header>
+  <main aria-label="Watermarked design portfolio">
+    <object type="application/pdf" data="Portfolio_Elodie.pdf?v=e042203d#page=1&amp;view=FitH&amp;navpanes=0" aria-label="Elodie Liu’s watermarked design portfolio, seven selected projects">
+      <p class="fallback">Read the portfolio in your PDF viewer. <a href="Portfolio_Elodie.pdf?v=e042203d#page=1&amp;view=FitH">Open the PDF</a></p>
+    </object>
+  </main>
   <script>
-    const projects = document.getElementById('projects');
-    document.addEventListener('click', (event) => {
-      if (!projects.contains(event.target) || event.target.closest('.menu a')) projects.open = false;
-    });
-    document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && projects.open) {
-        projects.open = false;
-        projects.querySelector('summary').focus();
-      }
-    });
+    // Keep previously shared links to individual projects working.
+    const projectAnchors = new Set(['#top', '#silent-witnesses', '#the-oasis-within', '#sing',
+      '#stroll-along-the-central-axis', '#echoes-of-the-march', '#cuda', '#keyway-drive', '#closing']);
+    if (projectAnchors.has(location.hash)) location.replace('projects.html' + location.hash);
   </script>
 </body>
 </html>
