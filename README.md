@@ -8,6 +8,12 @@ Seven selected projects in interaction design, XR and digital exhibitions.
 
 [Download the offline portfolio](https://github.com/elodie-ly/elodie-portfolio-main/archive/refs/heads/main.zip). Extract the ZIP and open `index.html`.
 
+## Interactive project · Pulse 5G
+
+[English demo](https://elodie-ly.github.io/elodie-portfolio-main/pulse/) · [Code and case study](pulse/) · [中文演示](https://elodie-ly.github.io/portfolio_Liu_Yunyi/pulse/)
+
+Explore regional churn, revenue changes and retention scenarios using synthetic telecom data.
+
 ## Read on GitHub
 
 <details>
